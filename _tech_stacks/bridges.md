@@ -2,7 +2,7 @@
 
 IBC bridges, cross-chain messaging, and interoperability infrastructure.
 
-**29 reports**
+**30 reports**
 
 ---
 
@@ -27,6 +27,10 @@ IBC bridges, cross-chain messaging, and interoperability infrastructure.
 
 - [Celer cBridge Flow](https://github.com/oak-security/audit-reports/blob/main/Celer/2022-05-14%20Audit%20Report%20-%20Celer%20cBridge%20Flow%20v1.0.pdf)
 - [Celer Flow Contracts](https://github.com/oak-security/audit-reports/blob/main/Celer/2024-09-20%20-%20Celer%20Flow%20Contracts.pdf)
+
+### Gravity Bridge
+
+- [Gravity Bridge Updates](https://github.com/oak-security/audit-reports/blob/main/Gravity%20Bridge/2026-12-01%20Audit%20Report%20-%20Gravity%20Bridge%20Updates.pdf)
 
 ### Helix Bridge
 

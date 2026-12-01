@@ -2,7 +2,7 @@
 
 Go-based blockchain cores, modules, and chains built on the Cosmos SDK (Tendermint/CometBFT).
 
-**67 reports**
+**68 reports**
 
 ---
 
@@ -86,6 +86,10 @@ Go-based blockchain cores, modules, and chains built on the Cosmos SDK (Tendermi
 ### Fairblock
 
 - [FairBlock fairyring](https://github.com/oak-security/audit-reports/blob/main/Fairblock/2023-10-02%20Audit%20Report%20-%20FairBlock%20fairyring%20v1.0.pdf)
+
+### Gravity Bridge
+
+- [Gravity Bridge Updates](https://github.com/oak-security/audit-reports/blob/main/Gravity%20Bridge/2026-12-01%20Audit%20Report%20-%20Gravity%20Bridge%20Updates.pdf)
 
 ### Hippo Protocol
 

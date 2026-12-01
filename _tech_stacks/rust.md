@@ -2,7 +2,7 @@
 
 Rust-based consensus engines, node libraries, and protocol cores outside CosmWasm.
 
-**20 reports**
+**21 reports**
 
 ---
 
@@ -30,6 +30,10 @@ Rust-based consensus engines, node libraries, and protocol cores outside CosmWas
 ### Filecoin Foundation
 
 - [Filecoin EVM (FEVM)](https://github.com/oak-security/audit-reports/blob/main/Filecoin%20Foundation/2023-03-09%20Audit%20Report%20-%20Filecoin%20EVM%20%28FEVM%29%20v1.1.pdf)
+
+### Gravity Bridge
+
+- [Gravity Bridge Updates](https://github.com/oak-security/audit-reports/blob/main/Gravity%20Bridge/2026-12-01%20Audit%20Report%20-%20Gravity%20Bridge%20Updates.pdf)
 
 ### Hyvechain precompiles
 
